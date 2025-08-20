@@ -30,7 +30,8 @@ JavaScript – Interatividade e dinâmica do agendador
 
 Clone o repositório:
 
-git clone https://github.com/JosueLucas.git
+git clone https://github.com/Josuelucas/GOJO
+
 
 
 Acesse a pasta do projeto:
